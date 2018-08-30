@@ -1,0 +1,1 @@
+This toolkit is developed and maintained by [Jibran Haider](http://jibranhaider.weebly.com/).
