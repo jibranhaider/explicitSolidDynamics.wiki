@@ -104,7 +104,7 @@ If needed, the directory can be cleaned using the <i>clean</i> script in prepara
 
 Some of the planned future work includes incorporation of the following features in this toolkit:
 * Advanced constitutive models including plasticity and thermo-elasticity.
-* Contact scenarios.
+* Contact scenarios including self-contact.
 * Arbitrary element shapes including tetrahedras and polyhedras.
 
 
