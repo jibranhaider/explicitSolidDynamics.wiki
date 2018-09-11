@@ -27,7 +27,7 @@ This toolkit is programmed using C++ and implemented within the object oriented 
 
 Once OpenFOAM is downloaded, it is recommended to check that the sample tutorials (provided with the release) work as expected. Prior knowledge of basics of OpenFOAM is recommended to make efficient use of this toolkit, however, it is not mandatory. If someone is interested to learn OpenFOAM then this [blog post](http://jibranhaider.weebly.com/blog/useful-references-for-openfoam-users) might be a good starting point.
 
-Please note that since this toolkit is quite self-contained, it can easily be adapted to previous versions of OpenFOAM.
+Please note that since this toolkit is quite self-contained so it can easily be adapted to previous versions of OpenFOAM.
 
 
 
@@ -37,7 +37,7 @@ Please note that since this toolkit is quite self-contained, it can easily be ad
 
 ## Installation
 
-The toolkit can be obtained through command line as
+The toolkit can be obtained by cloning the existing repository.
 ```
 git clone https://github.com/jibranhaider/explicitSolidDynamics
 ```
@@ -69,21 +69,21 @@ paraFoam
 
 In ParaView, load the nodal displacement field <i>uN</i> under Point Fields in the properties toolbar in order to visualise deformation.
  
-<img src="https://raw.githubusercontent.com/jibranhaider/explicitSolidDynamics/master/docs/postProcessing/pointFields.png" width="30%">
+<img src="https://raw.githubusercontent.com/jibranhaider/explicitSolidDynamics/master/docs/postProcessing/pointFields.png" width="35%">
 
 <br/>
 <br/>
 
 Now apply the <i>Warp By Vector</i> filter to move the mesh according to the nodal displacements.
 
-<img src="https://raw.githubusercontent.com/jibranhaider/explicitSolidDynamics/master/docs/postProcessing/warpByVector.png" width="30%">
+<img src="https://raw.githubusercontent.com/jibranhaider/explicitSolidDynamics/master/docs/postProcessing/warpByVector.png" width="35%">
 
 <br/>
 <br/>
 
 The VCR controls in ParaView can then be used to visualise the deformation along with cell-wise pressure distribution.
 
-<img src="https://raw.githubusercontent.com/jibranhaider/explicitSolidDynamics/master/docs/gifs/twistingColumn.gif" width="7%">
+<img src="https://raw.githubusercontent.com/jibranhaider/explicitSolidDynamics/master/docs/gifs/twistingColumn.gif" width="8%">
 
 
 <br/>
@@ -103,9 +103,9 @@ If needed, the directory can be cleaned using the <i>clean</i> script in prepara
 ## Future work
 
 Some of the planned future work includes incorporation of the following features in this toolkit:
-* Inclusion of advanced constitutive models including plasticity and thermo-elasticity.
-* Ability to tackle contact problems.
-* Handling of arbitrary element shapes including tetrahedras and polyhedras.
+* Advanced constitutive models including plasticity and thermo-elasticity.
+* Contact scenarios.
+* Arbitrary element shapes including tetrahedras and polyhedras.
 
 
 
