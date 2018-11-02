@@ -111,16 +111,17 @@ Some of the planned future work includes incorporation of the following features
 
 
 
-
-
-
 <br/><br/>
 <hr>
 
 ## References
 
 <ol>
-<li>J. Haider, C. H. Lee, A. J. Gil, A . Huerta and J. Bonet. "<i>Development of a high performance parallel computing toolkit for fast solid dynamics in OpenFOAM</i>", Computer Physics Communications. (Submitted)
+<li>J. Haider, C. H. Lee, A. J. Gil, J. Bonet and A. Huerta. "<i>Development of a high performance parallel computing toolkit for fast solid dynamics in OpenFOAM</i>", Computer Physics Communications. (Submitted)
+</li>
+
+<li>J. Haider, C. H. Lee, A. J. Gil, J. Bonet and A. Huerta. "<i>Explicit solid dynamics in OpenFOAM</i>", In proceedings of the 6th ESI OpenFOAM User Conference, Hamburg, Germany, 23-25 October, 2018. &nbsp;
+[<a href="https://www.researchgate.net/publication/328697410_Explicit_solid_dynamics_in_OpenFOAM" target="_blank">Download</a>]
 </li>
 
 <li>J. Haider. "<i>An upwind cell centred Finite Volume Method for large strain explicit solid dynamics in OpenFOAM</i>", PhD dissertation, Swansea University and Universitat Politècnica de Catalunya, 2018. &nbsp; [<a href="https://www.researchgate.net/publication/327052023_An_upwind_cell_centred_Finite_Volume_Method_for_large_strain_explicit_solid_dynamics_in_OpenFOAM" target="_blank">Download</a>]
@@ -135,7 +136,7 @@ J. Haider, C. H. Lee, A. J. Gil, A . Huerta and J. Bonet. "<i>An upwind cell cen
 [<a href="https://www.researchgate.net/publication/302919813_A_first_order_hyperbolic_framework_for_large_strain_computational_solid_dynamics_An_upwind_cell_centred_Total_Lagrangian_scheme" target="_blank">Download</a>]
 </li>
 
-<li>J. Haider, C. H. Lee, A. J. Gil, J. Bonet and A. Huerta. "<i>Large strain solid dynamics in OpenFOAM</i>". In proceedings of the 4th OpenFOAM User Conference, Cologne, Germany, 11-13 October, 2016. &nbsp;
+<li>J. Haider, C. H. Lee, A. J. Gil, J. Bonet and A. Huerta. "<i>Large strain solid dynamics in OpenFOAM</i>". In proceedings of the 4th ESI OpenFOAM User Conference, Cologne, Germany, 11-13 October, 2016. &nbsp;
 [<a href="https://www.researchgate.net/publication/322252036_Large_strain_solid_dynamics_in_OpenFOAM" target="_blank">Download</a>]
 </li>
 
