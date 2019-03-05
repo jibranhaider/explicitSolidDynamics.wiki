@@ -1,4 +1,4 @@
-Welcome to the documentation page of explicitSolidDynamics toolkit.
+Welcome to the documentation of explicitSolidDynamics toolkit.
 
 ## Contents
 
