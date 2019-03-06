@@ -1,6 +1,6 @@
 The structure of the tutorials directory included in this repository is similar to the official OpenFOAM releases and is shown below
 
-<img src="https://github.com/jibranhaider/explicitSolidDynamics/blob/development/docs/toolkit/tutorials_structure.png" width="36%">
+<img src="https://github.com/jibranhaider/explicitSolidDynamics/blob/development/docs/toolkit/tutorials_structure.png" width="45%">
 
 
 <br/><br/>
