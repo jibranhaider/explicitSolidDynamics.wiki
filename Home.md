@@ -1,4 +1,6 @@
-Welcome to the documentation of explicitSolidDynamics toolkit.
+Welcome to the wiki documentation of the [cell centred explicit solid dynamics toolkit](https://github.com/jibranhaider/explicitSolidDynamics) developed for OpenFOAM. 
+
+This documentation can also be used as a guide for the alternate [vertex centred toolkit](https://github.com/jibranhaider/explicitSolidDynamics_vc).
 
 ## Contents
 
