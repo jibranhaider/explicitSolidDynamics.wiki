@@ -5,7 +5,7 @@ The toolkit is programmed using C++ and implemented within the object oriented e
 Currently the cell-centred repository is only compatible with the latest OpenFOAM Foundation release ([v7](https://openfoam.org/release/7/)). The vertex-centred toolkit supports OpenFOAM Foundation releases ([v7](https://openfoam.org/release/7/), [v6](https://openfoam.org/version/6/), [v5](https://openfoam.org/version/5.0/), [v4](https://openfoam.org/version/4.0/)). Note that both toolkits can easily be adapted to previous versions of OpenFOAM.
 
 
-Once OpenFOAM is downloaded, it is recommended to check that the sample tutorials (provided with the release) work as expected. Prior knowledge of basics of OpenFOAM is recommended, however, it is not mandatory. If someone is interested to learn OpenFOAM then this [blog post](http://jibranhaider.weebly.com/blog/useful-references-for-openfoam-users) might be a good starting point.
+Once OpenFOAM is downloaded, it is recommended to check that the sample tutorials (provided with the release) work as expected. Prior knowledge of basics of OpenFOAM is recommended, however, it is not mandatory. If someone is interested to learn OpenFOAM then this [blog post](https://jibranhaider.com/blog/references-for-openfoam-users-and-developers/) might be a good starting point.
 
 The cell-centred toolkit can be obtained by cloning the existing repository.
 ```
