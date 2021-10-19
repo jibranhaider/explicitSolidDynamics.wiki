@@ -4,5 +4,5 @@ Welcome to the wiki documentation of the [cell centred explicit solid dynamics t
 
 * [Installation](https://github.com/jibranhaider/explicitSolidDynamics/wiki/Installation)
 * [Tutorials](https://github.com/jibranhaider/explicitSolidDynamics/wiki/Tutorials)
-* [FAQs](https://github.com/jibranhaider/explicitSolidDynamics/wiki/FAQs)
+* [Upcoming features](https://github.com/jibranhaider/explicitSolidDynamics/wiki/Upcoming-features)
 * [References](https://github.com/jibranhaider/explicitSolidDynamics/wiki/References)
