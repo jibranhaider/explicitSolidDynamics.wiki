@@ -1,6 +1,4 @@
-
-***
-### New features to be released
+## New features to be released
 * Thermo-mechanics
 * ALE formulation for multi-physics solids
 * Large strain contact dynamics problems
@@ -8,9 +6,9 @@
 * Incompressibility
 * Quasi-static formulation 
 
-***
+<br/>
 
-### Future work
+## Future work
 * Parallel implementation of the vertex centred scheme
 * Thermally coupled solid-fluid interaction
 * Multi-material modelling
